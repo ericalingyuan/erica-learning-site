@@ -93,3 +93,4 @@ li:has(> input[type="checkbox"]) { list-style: none; margin-left: -1.2rem; }
 a.edit { margin-left: 0.6rem; font-size: 0.82rem; color: #666; }
 .edit-note { margin-top: 2.5rem; border-top: 1px solid #ddd; padding-top: 0.6rem; }
 .edit-note a.edit { margin-left: 0; }
+table { margin: 1rem 0; }
